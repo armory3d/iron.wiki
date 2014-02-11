@@ -1,1 +1,1 @@
-Welcome to the kit wiki!
+Welcome to the wings wiki!
