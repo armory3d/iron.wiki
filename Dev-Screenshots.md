@@ -14,3 +14,5 @@ iOS testing
 ![](https://31.media.tumblr.com/7061f14516a2ead56b9a1d6f718a8b44/tumblr_mnk5jaz0NN1qd1z9eo10_r1_1280.jpg)
 Creating custom shaders demo
 ![](https://38.media.tumblr.com/b8a06f1d83e8698d76e1518b3851687c/tumblr_nfih7tC3eG1qd1z9eo2_r1_1280.png)
+Chess board demo
+![](https://31.media.tumblr.com/0546f3b02bb2b50ca5f1193b6235727b/tumblr_nfih7tC3eG1qd1z9eo4_r1_1280.png)
