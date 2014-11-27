@@ -3,3 +3,6 @@
 
 [Custom shaders](https://773cf71be6ac2f2e14faa0c6c0e01f38e9fbd443.googledrive.com/host/0B22ElR_OUmfdcU9TbGRfQUpRa1U/index.html)
 ![](https://33.media.tumblr.com/f8dfeed715f92f17cde631c3a14409ac/tumblr_nfih7tC3eG1qd1z9eo1_1280.png)
+
+[Chess board](https://9c21834665262ddee8dff7f73370c8f6cf64566d.googledrive.com/host/0B22ElR_OUmfdTkZieDFKRlZfQXM/index.html)
+![](https://31.media.tumblr.com/0546f3b02bb2b50ca5f1193b6235727b/tumblr_nfih7tC3eG1qd1z9eo4_r1_1280.png)
