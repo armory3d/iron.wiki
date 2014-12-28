@@ -9,7 +9,7 @@ Let's check if everything is in order by hitting the Run button in the build pan
 Select cube object and scale it up. Rename it to 'Ground'.
 ![](https://f27bf12690ae0215664c8b82a3dd862f1e3fed8d.googledrive.com/host/0B22ElR_OUmfdVE8tRU5NcGFyZ1k/2.png)  
 
-To add behaviours to objects, materials contain a special list of traits. Trait is a script coded in Haxe executed by target object. Objects can contain several materials at once which makes it easy to reuse them or create prefabs. Let's open materials panel and rename assigned material to 'MGround'. Look for Mesh Renderer in traits list and adjust color.
+To add behaviours to objects, materials contain a special list of traits. Trait is a script coded in Haxe executed by target object. Objects can contain several materials which makes it easy to reuse them or create prefabs. Let's open materials panel and rename assigned material to 'MGround'. Look for Mesh Renderer in traits list and adjust color.
 ![](https://f27bf12690ae0215664c8b82a3dd862f1e3fed8d.googledrive.com/host/0B22ElR_OUmfdVE8tRU5NcGFyZ1k/3.png)  
 
 Add new trait to material and select 'Rigid Body' type. Set mass to 0 to make body static.
