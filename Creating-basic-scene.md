@@ -33,14 +33,11 @@ Select every second face, enter vertex paint mode and paint selected faces.
 Switch to render panel and set clear color.
 ![](https://f27bf12690ae0215664c8b82a3dd862f1e3fed8d.googledrive.com/host/0B22ElR_OUmfdVE8tRU5NcGFyZ1k/10.png)  
 
-Let's make the camera controllable by user. Select Camera object, switch to materials panel and add a new trait. Set class name to 'CameraRotator'.
+Let's make the camera controllable by user. Select Camera object, switch to materials panel and add a new trait. Set class name to 'CameraRotator'. This will attach a script into our Camera object that modifies it's transform based on user input. To learn more about scripts see next tutorial.
 ![](https://f27bf12690ae0215664c8b82a3dd862f1e3fed8d.googledrive.com/host/0B22ElR_OUmfdVE8tRU5NcGFyZ1k/11.png)  
 
-Now we can deploy our project! Switch to render panel, select HTML5 target and hit the Build button.
+Now we can deploy our project!:) Switch to render panel, select HTML5 target and hit the Build button. Size of exported files is just 842KB(153KB compressed!).
 ![](https://f27bf12690ae0215664c8b82a3dd862f1e3fed8d.googledrive.com/host/0B22ElR_OUmfdVE8tRU5NcGFyZ1k/12.png)  
-
-Size of exported files is just 842KB(153KB compressed!).
-![](https://f27bf12690ae0215664c8b82a3dd862f1e3fed8d.googledrive.com/host/0B22ElR_OUmfdVE8tRU5NcGFyZ1k/13.png)  
 
 Play [HTML5 demo](https://46df3c7cbfc2a690cedd760a438a088323479478.googledrive.com/host/0B22ElR_OUmfdRFVhLWVrakxjLVU/index.html) here(requires WebGL).
 ![](https://f27bf12690ae0215664c8b82a3dd862f1e3fed8d.googledrive.com/host/0B22ElR_OUmfdVE8tRU5NcGFyZ1k/14.png)
