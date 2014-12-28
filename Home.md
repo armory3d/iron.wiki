@@ -1,6 +1,6 @@
 General
 
-- [About](http://foxfw.com)
+- [About](https://github.com/luboslenco/fox/wiki/About)
 - [Tech](https://github.com/luboslenco/fox/wiki/Tech)
 - [Demos](https://github.com/luboslenco/fox/wiki/Demos)
   
