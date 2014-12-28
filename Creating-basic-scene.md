@@ -4,7 +4,7 @@ We will begin with a starting scene containing just a single cube in the center 
 Let's check if everything is in order by hitting the Run button in the build panel. Our scene will show up on screen.
 ![](https://f27bf12690ae0215664c8b82a3dd862f1e3fed8d.googledrive.com/host/0B22ElR_OUmfdVE8tRU5NcGFyZ1k/1.png)  
 
-Scale cube object up a little and rename it to 'Ground'
+Select cube object and scale it up a little. Rename it to 'Ground'.
 ![](https://f27bf12690ae0215664c8b82a3dd862f1e3fed8d.googledrive.com/host/0B22ElR_OUmfdVE8tRU5NcGFyZ1k/2.png)  
 
 Open materials panel and rename assigned material to 'MGround'. Look for Mesh Renderer in traits list and adjust color.
