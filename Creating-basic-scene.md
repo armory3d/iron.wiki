@@ -13,7 +13,7 @@ Open materials panel and rename assigned material to 'MGround'. Look for Mesh Re
 Add new trait to material and select 'Rigid Body' type. Set mass to 0 to make body static.
 ![](https://f27bf12690ae0215664c8b82a3dd862f1e3fed8d.googledrive.com/host/0B22ElR_OUmfdVE8tRU5NcGFyZ1k/4.png)  
 
-Create a new object and place it above the ground.
+Create a new cube object and place it above the ground.
 ![](https://f27bf12690ae0215664c8b82a3dd862f1e3fed8d.googledrive.com/host/0B22ElR_OUmfdVE8tRU5NcGFyZ1k/5.png)  
 
 Switch to materials panel and create new material. Name it 'MCube', add Mesh Renderer and Rigid Body traits. This time we will keep mass at 1 to make dynamic body.
