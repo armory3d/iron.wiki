@@ -24,7 +24,7 @@ Switch to materials panel and create new material. Name it 'MCube', add Mesh Ren
 Create a few linked copies of cube object and place them above each other.
 ![](https://f27bf12690ae0215664c8b82a3dd862f1e3fed8d.googledrive.com/host/0B22ElR_OUmfdVE8tRU5NcGFyZ1k/7.png)  
 
-To make ground a little more interesting, select Ground object and enter edit mode. Subidive top face.
+To make ground a little more interesting, select it and enter edit mode. Subidive top face.
 ![](https://f27bf12690ae0215664c8b82a3dd862f1e3fed8d.googledrive.com/host/0B22ElR_OUmfdVE8tRU5NcGFyZ1k/8.png)  
 
 Select every second face, enter vertex paint mode and paint selected faces.
