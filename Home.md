@@ -1,7 +1,10 @@
-Fox Framework
+General
 
 - [About](http://foxfw.com)
 - [Tech](https://github.com/luboslenco/fox/wiki/Tech)
 - [Demos](https://github.com/luboslenco/fox/wiki/Demos)
+  
+Tutorials
+
 - [Getting started](https://github.com/luboslenco/fox/wiki/Getting-started)
 - [Creating basic scene](https://github.com/luboslenco/fox/wiki/Creating-basic-scene)
