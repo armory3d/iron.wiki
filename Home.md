@@ -7,8 +7,8 @@ General
 Tutorials
 
 - [Getting started](https://github.com/luboslenco/fox/wiki/Getting-started)
-- [Basic physics](https://github.com/luboslenco/fox/wiki/Creating-basic-scene)
-- [Basic scripting](https://github.com/luboslenco/fox/wiki/Pong)
+- [Basic physics](https://github.com/luboslenco/fox/wiki/Basic-physics)
+- [Basic scripting](https://github.com/luboslenco/fox/wiki/Basic-scripting)
 
 TBD  
 
