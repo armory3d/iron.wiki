@@ -8,3 +8,4 @@ Tutorials
 
 - [Getting started](https://github.com/luboslenco/fox/wiki/Getting-started)
 - [Creating basic scene](https://github.com/luboslenco/fox/wiki/Creating-basic-scene)
+- [Pong](https://github.com/luboslenco/fox/wiki/Pong)
