@@ -1,6 +1,6 @@
 Following is a preview of workflow used to make games in Blender with Haxe and Kha.  
 
-We will begin with a starting scene containing just a single cube in the center and a camera.
+We will begin with empty scene containing just a single cube in the center and a camera.
 ![](https://f27bf12690ae0215664c8b82a3dd862f1e3fed8d.googledrive.com/host/0B22ElR_OUmfdVE8tRU5NcGFyZ1k/0.png)  
 
 Let's check if everything is in order by hitting the Run button in the build panel. Our scene will show up on screen.
