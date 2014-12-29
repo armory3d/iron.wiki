@@ -13,6 +13,7 @@ Tutorials
 TBD  
 
 - [Assets management](https://github.com/luboslenco/fox/wiki/Assets-management)
+- [Instancing](https://github.com/luboslenco/fox/wiki/Instancing)
 - [Scene instancing](https://github.com/luboslenco/fox/wiki/Scene-instancing)
 - [Nesting](https://github.com/luboslenco/fox/wiki/Nesting)
 - [Animation](https://github.com/luboslenco/fox/wiki/Animation)
