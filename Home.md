@@ -14,6 +14,7 @@ TBD
 
 - [Assets management](https://github.com/luboslenco/fox/wiki/Assets-management)
 - [Scene instancing](https://github.com/luboslenco/fox/wiki/Scene-instancing)
+- [Nesting](https://github.com/luboslenco/fox/wiki/Nesting)
 - [Animation](https://github.com/luboslenco/fox/wiki/Animation)
 - [Billboards](https://github.com/luboslenco/fox/wiki/Billboards)
 - [Particles](https://github.com/luboslenco/fox/wiki/Particles)
