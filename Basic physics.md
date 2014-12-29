@@ -39,5 +39,5 @@ Let's make the camera controllable by user. Select Camera object, switch to mate
 Now we can deploy our project! :) Switch to render panel, select HTML5 target and hit the Build button. Size of exported files is just 842KB(153KB compressed!).
 ![](https://f27bf12690ae0215664c8b82a3dd862f1e3fed8d.googledrive.com/host/0B22ElR_OUmfdVE8tRU5NcGFyZ1k/12.png)  
 
-Play [HTML5 demo](https://46df3c7cbfc2a690cedd760a438a088323479478.googledrive.com/host/0B22ElR_OUmfdRFVhLWVrakxjLVU/index.html)(requires WebGL).
+Play [HTML5 demo](https://46df3c7cbfc2a690cedd760a438a088323479478.googledrive.com/host/0B22ElR_OUmfdRFVhLWVrakxjLVU/index.html) (requires WebGL).
 ![](https://f27bf12690ae0215664c8b82a3dd862f1e3fed8d.googledrive.com/host/0B22ElR_OUmfdVE8tRU5NcGFyZ1k/14.png)
