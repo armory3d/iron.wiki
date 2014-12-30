@@ -19,4 +19,6 @@ TBD
 - [Animation](https://github.com/luboslenco/fox/wiki/Animation)
 - [Billboards](https://github.com/luboslenco/fox/wiki/Billboards)
 - [Particles](https://github.com/luboslenco/fox/wiki/Particles)
-- [Custom renderers](https://github.com/luboslenco/fox/wiki/Custom renderers)
+- [Custom renderers](https://github.com/luboslenco/fox/wiki/Custom-renderers)
+- [PSD plugin](https://github.com/luboslenco/fox/wiki/PSD-plugin)
+- [Sublime Text plugin](https://github.com/luboslenco/fox/wiki/Sublime-text-plugin)
