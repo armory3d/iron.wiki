@@ -1,33 +1,63 @@
+We already learned how to compose scene and create behaviours using traits. This time we will build the most basic game and show how to script custom traits. Start up our default scene.
 ![](https://googledrive.com/host/0B22ElR_OUmfdbkpDVGNCTmhmd1U/0.png)
+  
 
+Move camera on top of the scene.
 ![](https://googledrive.com/host/0B22ElR_OUmfdbkpDVGNCTmhmd1U/1.png)
+  
 
+Move cube left, scale it so it looks like a bat and rename it to 'Bat1'.
 ![](https://googledrive.com/host/0B22ElR_OUmfdbkpDVGNCTmhmd1U/2.png)
+  
 
+Enter materials panel, rename material to 'MBatRed' and adjust color of Mesh Renderer.
 ![](https://googledrive.com/host/0B22ElR_OUmfdbkpDVGNCTmhmd1U/3.png)
+  
 
+Create a duplicate of bat and move it right. Set material to 'MBatGreen' and adjust color of Mesh Renderer.
 ![](https://googledrive.com/host/0B22ElR_OUmfdbkpDVGNCTmhmd1U/4.png)
+  
 
+Create a new sphere in the center, scale it down and rename it to 'Ball'. Set material to 'MBall' and create Mesh Renderer trait.
 ![](https://googledrive.com/host/0B22ElR_OUmfdbkpDVGNCTmhmd1U/5.png)
+  
 
+Instead of moving objects on our own, we will use physics system. Select Bat1 and create Rigid Body trait. Set mass to 1000 so the bat will be heavier than ball. Now we want to let player control the bat. Create a new trait and set class to PlayerController.
 ![](https://googledrive.com/host/0B22ElR_OUmfdbkpDVGNCTmhmd1U/6.png)
+  
 
+Let's prepare our PlayerController script. Switch to text editor mode, make new text file and name it 'PlayerController.hx'. Hit 'Save As' button and save the file in the same directory as specified in 'Package' property in build panel.
 ![](https://googledrive.com/host/0B22ElR_OUmfdbkpDVGNCTmhmd1U/7.png)
+  
 
+The resulting script will look like this.
 ![](https://googledrive.com/host/0B22ElR_OUmfdbkpDVGNCTmhmd1U/8.png)
+  
 
+Select 'Bat2', create Rigid Body and set mass to 1000. We want to let simple AI control this bat. Create a new trait and set class to AIController.
 ![](https://googledrive.com/host/0B22ElR_OUmfdbkpDVGNCTmhmd1U/9.png)
+  
 
+Finally, select 'Ball', create Rigid Body and set type to Sphere. We want to move the ball and reset it when it goes out of screen. Create a new trait and set class to BallController.
 ![](https://googledrive.com/host/0B22ElR_OUmfdbkpDVGNCTmhmd1U/10.png)
 
+We want the ball to bounce when it hits top or bottom of screen. Create a new cube, scale it and move up. Set name to 'Wall1'.
 ![](https://googledrive.com/host/0B22ElR_OUmfdbkpDVGNCTmhmd1U/11.png)
+  
 
+Add Rigid Body and set mass to 0 to make it static. We will not add a Mesh Renderer trait so the mesh will be invisible.
 ![](https://googledrive.com/host/0B22ElR_OUmfdbkpDVGNCTmhmd1U/12.png)
+  
 
+Create a linked duplicate of wall object and move it down.
 ![](https://googledrive.com/host/0B22ElR_OUmfdbkpDVGNCTmhmd1U/13.png)
+  
 
+Switch to render panel and set gravity to 0,0,0 so our objects won't fall down. Adjust clear color as you wish. Hit 'Run' to play the game!
 ![](https://googledrive.com/host/0B22ElR_OUmfdbkpDVGNCTmhmd1U/14.png)
+  
 
+Play [HTML5 demo](https://1ad6074cd7ce43c1d4bad9b9ec068d25634d98a3.googledrive.com/host/0B22ElR_OUmfdM3VKS1FZZEdQOGM/index.html) (requires WebGL).
 ![](https://googledrive.com/host/0B22ElR_OUmfdbkpDVGNCTmhmd1U/15.png)
 
 
@@ -140,7 +170,7 @@ asd
         
         public function update() {
             if (body.collided) {
-                var vel = body.body.linearVelocity;
+                var vel = body.linearVelocity;
                 vel.x *= 5;
                 vel.y *= 5;
                 
@@ -152,8 +182,3 @@ asd
             if (transform.x < -15 || transform.x > 15) resetBall();
         }
     }
-
-
-
-
-Play [HTML5 demo](https://1ad6074cd7ce43c1d4bad9b9ec068d25634d98a3.googledrive.com/host/0B22ElR_OUmfdM3VKS1FZZEdQOGM/index.html) (requires WebGL).
