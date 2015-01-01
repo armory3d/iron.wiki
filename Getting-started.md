@@ -9,5 +9,5 @@
 4. Locate build section in Render panel. Hit Fetch button to download all needed dependencies into a folder that contains .blend file. This will take a while!  
 ![](https://b17c8c2ff20c4ef45a5a39d6a057dd96b361387d.googledrive.com/host/0B22ElR_OUmfdb2lGLUxMYzJHeHM/1.png)
   
-5. Once the download is finished, hit Run button to build project and your blender scene will pop up on screen.
+5. Once the download is finished, hit Run button to build project and your Blender scene will pop up on screen.
 ![](https://b17c8c2ff20c4ef45a5a39d6a057dd96b361387d.googledrive.com/host/0B22ElR_OUmfdb2lGLUxMYzJHeHM/2.png)
