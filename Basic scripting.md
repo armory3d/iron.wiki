@@ -37,6 +37,7 @@ Let's prepare our PlayerController script. Switch to text editor mode, make new 
     import fox.core.IUpdateable;
     import fox.trait.Input;
     import fox.trait.Transform;
+    import fox.trait.RigidBody;
     import fox.Root;
 
     class PlayerController extends Trait implements IUpdateable {
@@ -46,6 +47,9 @@ Let's prepare our PlayerController script. Switch to text editor mode, make new 
         
         @inject
         var transform:Transform;
+  
+        @inject
+        var body:RigidBody;
 
         public function new() {
             super();
@@ -54,6 +58,7 @@ Let's prepare our PlayerController script. Switch to text editor mode, make new 
         public function update() {
             transform.y = (-(input.y / Root.h) * 2 + 1) * 8;
             transform.y = Math.clamp(transform.y, -6, 6);
+            body.syncBody();
         }
     }
   
@@ -104,6 +109,8 @@ Select 'Bat2', create Rigid Body and set mass to 1000. We want to let simple AI 
                 
                 transform.y += 15 * Time.delta * side;
                 transform.y = Math.clamp(transform.y, -6, 6);
+
+                body.syncBody();
             }
         }
     }
