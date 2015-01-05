@@ -1,3 +1,5 @@
+Note: Still in early phase, expect broken things everywhere. However, exporting to HTML5 should work on all platforms. Any help is appreciated!  
+
 ###### General
 
 - [About](https://github.com/luboslenco/fox/wiki/About)
