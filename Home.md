@@ -24,5 +24,6 @@ Note: Still in early phase, expect broken things everywhere. However, exporting 
 - [Billboards](https://github.com/luboslenco/fox/wiki/Billboards)
 - [Particles](https://github.com/luboslenco/fox/wiki/Particles)
 - [Custom renderers](https://github.com/luboslenco/fox/wiki/Custom-renderers)
+- [Logic nodes](https://github.com/luboslenco/fox/wiki/Logic-nodes)
 - [PSD plugin](https://github.com/luboslenco/fox/wiki/PSD-plugin)
 - [Sublime Text plugin](https://github.com/luboslenco/fox/wiki/Sublime-text-plugin)
