@@ -6,28 +6,24 @@ Move camera on top of the scene.
 ![](https://googledrive.com/host/0B22ElR_OUmfdbkpDVGNCTmhmd1U/1.png)
   
 
-Move cube left, scale it so it looks like a bat and rename it to 'Bat1'.
+Move cube left, scale it so it looks like a bat and rename it to 'Bat1'. Set collection name to 'BatPlayer'. Adjust color of assigned material in node editor.
 ![](https://googledrive.com/host/0B22ElR_OUmfdbkpDVGNCTmhmd1U/2.png)
   
 
-Enter materials panel, rename material to 'MBatRed' and adjust color of Mesh Renderer.
+Create a duplicate of bat and move it right. Create a new collection, name it 'BatOpponent' and add Mesh Renderer trait. Assign a new material named 'MaterialOpponent' and adjust color in node editor. Assign newly created material to Mesh Renderer.
 ![](https://googledrive.com/host/0B22ElR_OUmfdbkpDVGNCTmhmd1U/3.png)
   
 
-Create a duplicate of bat and move it right. Set material to 'MBatGreen' and adjust color of Mesh Renderer.
+Create a new sphere in the center, scale it down and rename it to 'Ball'. Create a new collection named 'Ball' and add Mesh Renderer trait. Assign a new material 'MaterialBall' and assign it to Mesh Renderer.
 ![](https://googledrive.com/host/0B22ElR_OUmfdbkpDVGNCTmhmd1U/4.png)
   
 
-Create a new sphere in the center, scale it down and rename it to 'Ball'. Set material to 'MBall' and create Mesh Renderer trait.
+Instead of moving objects on our own, we will use physics system. Select Bat1 and create Rigid Body trait. Set mass to 1000 so the bat will be heavier than ball. Now we want to let player control the bat. Create a new trait and set class to PlayerController.
 ![](https://googledrive.com/host/0B22ElR_OUmfdbkpDVGNCTmhmd1U/5.png)
   
 
-Instead of moving objects on our own, we will use physics system. Select Bat1 and create Rigid Body trait. Set mass to 1000 so the bat will be heavier than ball. Now we want to let player control the bat. Create a new trait and set class to PlayerController.
-![](https://googledrive.com/host/0B22ElR_OUmfdbkpDVGNCTmhmd1U/6.png)
-  
-
 Let's prepare our PlayerController script. Switch to text editor mode, make new text file and name it 'PlayerController.hx'. Hit 'Save As' button and save the file in the same directory as specified in 'Package' property in build panel.
-![](https://googledrive.com/host/0B22ElR_OUmfdbkpDVGNCTmhmd1U/7.png)
+![](https://googledrive.com/host/0B22ElR_OUmfdbkpDVGNCTmhmd1U/6.png)
   
 
     package com.luboslenco.test;
@@ -58,13 +54,12 @@ Let's prepare our PlayerController script. Switch to text editor mode, make new 
     }
   
 
-
 The resulting script will look like this.
-![](https://googledrive.com/host/0B22ElR_OUmfdbkpDVGNCTmhmd1U/8.png)
+![](https://googledrive.com/host/0B22ElR_OUmfdbkpDVGNCTmhmd1U/7.png)
   
 
 Select 'Bat2', create Rigid Body and set mass to 1000. We want to let simple AI control this bat. Create a new trait and set class to AIController.
-![](https://googledrive.com/host/0B22ElR_OUmfdbkpDVGNCTmhmd1U/9.png)
+![](https://googledrive.com/host/0B22ElR_OUmfdbkpDVGNCTmhmd1U/7_2.png)
   
 
     package com.luboslenco.test;
@@ -104,9 +99,14 @@ Select 'Bat2', create Rigid Body and set mass to 1000. We want to let simple AI 
         }
     }
   
-
-
 Finally, select 'Ball', create Rigid Body and set type to Sphere. We want to move the ball and reset it when it goes out of screen. Create a new trait and set class to BallController.
+![](https://googledrive.com/host/0B22ElR_OUmfdbkpDVGNCTmhmd1U/8.png)
+  
+
+![](https://googledrive.com/host/0B22ElR_OUmfdbkpDVGNCTmhmd1U/9.png)
+  
+
+
 ![](https://googledrive.com/host/0B22ElR_OUmfdbkpDVGNCTmhmd1U/10.png)
   
 
