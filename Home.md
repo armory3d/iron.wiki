@@ -14,6 +14,7 @@ Note: Still in early phase, expect broken things everywhere. However, exporting 
 
 ###### TODO
 
+- [Materials](https://github.com/luboslenco/fox/wiki/Materials)
 - [Assets management](https://github.com/luboslenco/fox/wiki/Assets-management)
 - [Instancing](https://github.com/luboslenco/fox/wiki/Instancing)
 - [Scene instancing](https://github.com/luboslenco/fox/wiki/Scene-instancing)
