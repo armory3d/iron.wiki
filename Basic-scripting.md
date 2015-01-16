@@ -103,14 +103,6 @@ Finally, select 'Ball', create Rigid Body and set type to Sphere. We want to mov
 ![](https://googledrive.com/host/0B22ElR_OUmfdbkpDVGNCTmhmd1U/8.png)
   
 
-![](https://googledrive.com/host/0B22ElR_OUmfdbkpDVGNCTmhmd1U/9.png)
-  
-
-
-![](https://googledrive.com/host/0B22ElR_OUmfdbkpDVGNCTmhmd1U/10.png)
-  
-
-
     package com.luboslenco.test;
 
     import fox.core.Trait;
@@ -159,22 +151,21 @@ Finally, select 'Ball', create Rigid Body and set type to Sphere. We want to mov
     }
   
 
-
 We want the ball to bounce when it hits top or bottom of screen. Create a new cube, scale it and move up. Set name to 'Wall1'.
-![](https://googledrive.com/host/0B22ElR_OUmfdbkpDVGNCTmhmd1U/11.png)
+![](https://googledrive.com/host/0B22ElR_OUmfdbkpDVGNCTmhmd1U/9.png)
   
 
 Add Rigid Body and set mass to 0 to make it static. We will not add a Mesh Renderer trait so the mesh will be invisible.
-![](https://googledrive.com/host/0B22ElR_OUmfdbkpDVGNCTmhmd1U/12.png)
+![](https://googledrive.com/host/0B22ElR_OUmfdbkpDVGNCTmhmd1U/10.png)
   
 
 Create a linked duplicate of wall object and move it down.
-![](https://googledrive.com/host/0B22ElR_OUmfdbkpDVGNCTmhmd1U/13.png)
+![](https://googledrive.com/host/0B22ElR_OUmfdbkpDVGNCTmhmd1U/11.png)
   
 
 Switch to render panel and set gravity to 0,0,0 so our objects won't fall down. Adjust clear color as you wish. Hit 'Run' to play the game!
-![](https://googledrive.com/host/0B22ElR_OUmfdbkpDVGNCTmhmd1U/14.png)
+![](https://googledrive.com/host/0B22ElR_OUmfdbkpDVGNCTmhmd1U/12.png)
   
 
 Play [HTML5 demo](https://1ad6074cd7ce43c1d4bad9b9ec068d25634d98a3.googledrive.com/host/0B22ElR_OUmfdM3VKS1FZZEdQOGM/index.html) (requires WebGL).
-![](https://googledrive.com/host/0B22ElR_OUmfdbkpDVGNCTmhmd1U/15.png)
+![](https://googledrive.com/host/0B22ElR_OUmfdbkpDVGNCTmhmd1U/13.png)
