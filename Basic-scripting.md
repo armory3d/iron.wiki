@@ -1,4 +1,4 @@
-We already learned how to compose scene and create behaviours using traits. This time we will build the most basic game and show how to script custom traits. Start up our default scene.
+We already [learned](https://github.com/luboslenco/fox/wiki/Basic-physics) how to compose scene and create behaviours using traits. This time we will build the most basic game and show how to script custom traits. Start up our default scene.
 ![](https://googledrive.com/host/0B22ElR_OUmfdbkpDVGNCTmhmd1U/0.png)
   
 
