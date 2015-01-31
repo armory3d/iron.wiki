@@ -31,3 +31,4 @@ Note: Still in early phase, expect broken things everywhere. However, exporting 
 - [Blender guide](https://github.com/luboslenco/fox/wiki/Blender-guide)
 - [PSD plugin](https://github.com/luboslenco/fox/wiki/PSD-plugin)
 - [Sublime Text plugin](https://github.com/luboslenco/fox/wiki/Sublime-text-plugin)
+- [Debugging](https://github.com/luboslenco/fox/wiki/Debugging)
