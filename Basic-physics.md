@@ -43,5 +43,5 @@ Set up camera position so the scene is visible.
 Now we can deploy our project! Switch to render panel, select HTML5 target and hit the 'Build' button. Compiled project will be placed in 'project_root/build/html5' folder. Size of exported files is just 793KB(142KB compressed!).
 ![](https://f27bf12690ae0215664c8b82a3dd862f1e3fed8d.googledrive.com/host/0B22ElR_OUmfdVE8tRU5NcGFyZ1k/14.png)  
 
-If you want to test HTML5 locally, open exported folder in command line/terminal and use 'python -m SimpleHTTPServer' to start a local server. Navigate to '127.0.0.1' in WebGL compatible browser and your scene should be [displayed](https://46df3c7cbfc2a690cedd760a438a088323479478.googledrive.com/host/0B22ElR_OUmfdRFVhLWVrakxjLVU/index.html).
+If you want to test HTML5 locally, open exported folder in command line/terminal and use 'python -m SimpleHTTPServer' to start a local server. Navigate to '127.0.0.1' in WebGL compatible browser and your scene should be [displayed](https://46df3c7cbfc2a690cedd760a438a088323479478.googledrive.com/host/0B22ElR_OUmfdRFVhLWVrakxjLVU/index.html). This process is automated when using 'Run' button in Blender.
 ![](https://f27bf12690ae0215664c8b82a3dd862f1e3fed8d.googledrive.com/host/0B22ElR_OUmfdVE8tRU5NcGFyZ1k/16.png)
