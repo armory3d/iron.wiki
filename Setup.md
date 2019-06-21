@@ -1,5 +1,3 @@
-# Setup
-
 ## Quick start
 - Download the latest release of [KodeStudio](https://github.com/Kode/KodeStudio/releases)
 - `git clone --recursive https://github.com/Kode/Kha`
