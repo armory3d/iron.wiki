@@ -16,6 +16,5 @@ Useful tooling:
 - [Haxebullet](https://github.com/armory3d/haxebullet) for 3D physics
 - [Haxerecast](https://github.com/armory3d/haxerecast) for 3D navigation
 - [Zui](https://github.com/armory3d/zui) to build user interfaces
-- [iron_format](https://github.com/armory3d/iron_format) for 3D model import
-- [KodeStudio](https://github.com/Kode/KodeStudio/releases) as IDE
-- [Krom](https://github.com/Kode/Krom) for deployment
+- [armorbase_format](https://github.com/armory3d/armorbase/tree/main/Sources/arm/format) for 3D model import
+- [armorcore](https://github.com/armory3d/armorcore) for deployment
