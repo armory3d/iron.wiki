@@ -13,7 +13,7 @@ Iron does not import standard 3D file formats directly. Instead, a custom `.arm`
 
 [.arm exporter](https://github.com/armory3d/iron/blob/master/tools/io_export_arm.py) for Blender is provided. Blender can be operated from command line, making it easy to integrate is as an asset converter.
 
-To import `.fbx`/`.gltf`/`.obj` formats, use [iron_format](https://github.com/armory3d/iron_format).
+To import `.fbx`/`.gltf`/`.obj` formats, use [armorbase_format](https://github.com/armory3d/armorbase/tree/main/Sources/arm/format).
 
 ## Render pipeline
 
