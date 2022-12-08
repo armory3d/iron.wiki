@@ -1,10 +1,7 @@
 ## Quick start
-- Download the latest release of [KodeStudio](https://github.com/Kode/KodeStudio/releases)
-- `git clone --recursive https://github.com/Kode/Kha`
-- In KodeStudio go to *File > Preferences > Settings* and add `"kha.khaPath": "<PATH TO KHA>"` to your overrides
-  * Replace `PATH TO KHA` with the location of the Kha repo you cloned
+- Download [VS Code](https://code.visualstudio.com/) + [Kha Extension Pack](https://marketplace.visualstudio.com/items?itemName=kodetech.kha-extension-pack)
 - `git clone --recursive https://github.com/armory3d/iron_examples`
-- Drop one of the example folders into [KodeStudio](https://github.com/Kode/KodeStudio/releases)
+- Drop one of the example folders into VS Code
 - Run (F5)
 
 ## Content pipeline
