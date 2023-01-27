@@ -1,8 +1,6 @@
 ## Quick start
-- Download [VS Code](https://code.visualstudio.com/) + [Kha Extension Pack](https://marketplace.visualstudio.com/items?itemName=kodetech.kha-extension-pack)
-- `git clone --recursive https://github.com/armory3d/iron_examples`
-- Drop one of the example folders into VS Code
-- Run (F5)
+
+Check out [iron examples](https://github.com/armory3d/iron_examples).
 
 ## Content pipeline
 
@@ -10,7 +8,7 @@ Iron does not import standard 3D file formats directly. Instead, a custom `.arm`
 
 [.arm exporter](https://github.com/armory3d/iron/blob/master/tools/io_export_arm.py) for Blender is provided. Blender can be operated from command line, making it easy to integrate is as an asset converter.
 
-To import `.fbx`/`.gltf`/`.obj` formats, use [armorbase_format](https://github.com/armory3d/armorbase/tree/main/Sources/arm/format).
+To import `.fbx`/`.gltf`/`.obj` formats, see [armorbase_format](https://github.com/armory3d/armorbase/tree/main/Sources/arm/format).
 
 ## Render pipeline
 
