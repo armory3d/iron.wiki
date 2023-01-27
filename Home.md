@@ -2,9 +2,7 @@
 
 ![](https://armory3d.org/img/iron.jpg)
 
-Iron is a data-based, asynchronous engine for building portable 3D tools using [Kha](https://github.com/Kode/Kha), [Haxe](https://github.com/HaxeFoundation/haxe) and [WebAssembly](http://webassembly.org/). It is powering [Armory](https://armory3d.org), but is structured to run stand-alone.
-
-Iron handles render & content pipelines and lets you develop a custom visual engine on top of it.
+Iron is a data-based, asynchronous engine for building portable 3D applications. Iron handles render & content pipelines and lets you develop a custom visual engine on top of it.
 
 - [Get Iron](https://github.com/armory3d/iron)
 - [Examples](https://github.com/armory3d/iron_examples/)
