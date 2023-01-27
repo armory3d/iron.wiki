@@ -1,6 +1,6 @@
 # Welcome
 
-![](https://armory3d.org/img/iron.jpg)
+![](https://armory3d.org/git/iron.jpg)
 
 Iron is a data-based, asynchronous engine for building portable 3D applications. Iron handles render & content pipelines and lets you develop a custom visual engine on top of it.
 
